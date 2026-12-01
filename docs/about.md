@@ -6,14 +6,6 @@ lede: >-
   However, this is currently provided as an educational resource for clinical and public inquiry, thus, it is not intended as a substitute for direct medical evaluation or the clinical judgment of a licensed practitioner.
 ---
 
-## Our Mission
-
-Our mission is to unenclose pharmaceutical knowledge as a durable public trust. Since the public finances the discovery and validation of medical science, we believe authoritative clinical evidence and drug facts must remain permanently transparent and portable for all.
-
-## Our Vision Statement
-
-Building a world where essential medical evidence is managed as a self-sustaining clinical commons, making information freely accessible, traceable to its source, and perpetually protected from commercial enclosure.
-
 ## Our Values
 
 We value our community and their trustworthiness, meaning we think drug information should be legible and understandable for all levels of medical literacy. That's why we're making drug information that is easy to find, check, and cite: each medicine has a stable identity based on colloquial names, each fact can be traced to its source, and disagreements between sources are shown rather than sides being chosen.
